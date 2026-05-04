@@ -22,7 +22,7 @@ def main():
 `#----' `-----'""")
 
     
-    print("¡Hey! Soy tu amig@ ASCII y estoy feliz de conocerte.")
+    print("¡Hola! Soy tu compañero ASCII y estoy listo para enseñarte cosas geniales.")
 
     
     nombre = input("¿Cómo te llamas?: ")
@@ -30,12 +30,14 @@ def main():
 
     
     if edad < 18:
-        print(f"¡Qué onda {nombre}! Todavía eres menor de edad, con tus {edad} añitos llenos de energía.")
+        print(f"¡Qué onda {nombre}! Todavía eres menor de edad, con {edad} añitos llenos de energía y curiosidad.")
+        print("Prepárate, porque en el mundo de la programación, los jóvenes como tú son superpoderosos.")
     else:
-        print(f"¡Hey {nombre}! Ya eres mayor de edad y tienes {edad} años de pura sabiduría.")
+        print(f"¡Hey {nombre}! Ya eres mayor de edad y tienes {edad} años de pura experiencia y sabiduría.")
+        print("El mundo de la programación te espera con retos que solo tú puedes conquistar.")
 
     
-    print(f"Prepárate, {nombre}, porque el mundo de la programación te está esperando para aventuras increíbles!")
+    print(f"Vamos {nombre}, ¡que la aventura de la programación está por comenzar!")
 
 if __name__ == "__main__":
     main()
